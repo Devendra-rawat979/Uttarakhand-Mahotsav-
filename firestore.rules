@@ -1,0 +1,46 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Replace this placeholder with the Firebase Auth UID(s) of your admins.
+    function isAdmin() {
+      return request.auth != null && request.auth.uid in [
+        "REPLACE_WITH_ADMIN_UID"
+      ];
+    }
+
+    // Member contact details are never publicly readable. Visitors can only submit a valid registration.
+    match /members/{memberId} {
+      allow create: if request.resource.data.keys().hasOnly([
+          'registrationId','name','society','village','profession','mobile','email','createdAt'
+        ])
+        && request.resource.data.registrationId == memberId
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 100
+        && request.resource.data.society is string && request.resource.data.society.size() > 0 && request.resource.data.society.size() <= 150
+        && request.resource.data.village is string && request.resource.data.village.size() > 0 && request.resource.data.village.size() <= 120
+        && request.resource.data.profession is string && request.resource.data.profession.size() > 0 && request.resource.data.profession.size() <= 100
+        && request.resource.data.mobile is string && request.resource.data.mobile.matches('^[6-9][0-9]{9}$')
+        && request.resource.data.email is string && request.resource.data.email.size() <= 150;
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Public dashboard reads only the aggregate count. A count increment must be paired
+    // atomically with a new member document carrying the same registrationId.
+    match /stats/{statId} {
+      allow read: if statId == 'public';
+      allow create, delete: if isAdmin();
+      allow update: if statId == 'public'
+        && request.resource.data.keys().hasOnly(['memberCount','lastRegistrationId'])
+        && request.resource.data.memberCount == resource.data.memberCount + 1
+        && request.resource.data.lastRegistrationId is string
+        && existsAfter(/databases/$(database)/documents/members/$(request.resource.data.lastRegistrationId))
+        && getAfter(/databases/$(database)/documents/members/$(request.resource.data.lastRegistrationId)).data.registrationId == request.resource.data.lastRegistrationId;
+    }
+
+    // Publicly viewable community information; only admins can maintain it.
+    match /societies/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /sponsors/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /organisers/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /posters/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /meetings/{id} { allow read: if true; allow write: if isAdmin(); }
+  }
+}

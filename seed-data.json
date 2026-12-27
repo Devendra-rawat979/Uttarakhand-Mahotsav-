@@ -1,0 +1,159 @@
+{
+  "societies": [
+    "Samridhi Grand Avenue",
+    "Royal Nest",
+    "Hebitech Panchtatva",
+    "Cherry County",
+    "Ñirala Estate",
+    "Ajnara Le Garden",
+    "Hawelia Valencia Homes",
+    "Capetown Sec 74",
+    "La Solara",
+    "Casa Green",
+    "Aadersh Colony Sec 1",
+    "Aditiya World City Sec 4",
+    "Mayfair Residency",
+    "Ashoka Green Residence",
+    "Galaxy North Avenue 2",
+    "7th Avenue, Gaur City 1",
+    "Lotus Boulevard",
+    "Eros Sampoornam",
+    "La Residentia",
+    "JM Florence",
+    "Spring Meadows",
+    "Novena Green",
+    "Himalayan Pride",
+    "10th Avenue GC-2",
+    "11th Avenue GC-2",
+    "14th Avenue GC-2",
+    "Mahagun Mywood",
+    "Royal Towers",
+    "Fusion Homes",
+    "French Apartment",
+    "Green Arc",
+    "Patel Neo Town",
+    "Krishna Vatika",
+    "Amarpali Enchante",
+    "Amaatra Homes",
+    "Ashiyana Villa",
+    "Supertech Eco Vill 3",
+    "Gaur Saundaryam",
+    "Panchseel Villa",
+    "ATS Rhapsody, Sector-1, Greater Noida West",
+    "CRC Sublimes, Sector-1, Greater Noida West",
+    "Capital Athena, Sector-1, Greater Noida West",
+    "Supertech Eco Village 2",
+    "Ajnara Homes",
+    "Gaur Atulyam",
+    "Amarpali Leisure Park",
+    "SCC Saphire",
+    "Twin Chalet",
+    "Palm Ashiyana Greater Noida West",
+    "Amrapali Golf Homes",
+    "Kingswood",
+    "Arihant Arden",
+    "Mahagun Moderne",
+    "Galaxy North Ave-1",
+    "Lajpat Apartment Residence Welfare Association, Lajpat Nagar",
+    "Supertech Eco Village 1",
+    "16th Avenue",
+    "Amrapali Centurian Park (O2 Valley + Low Rise + Terrace Homes + Tropical Garden)",
+    "Amrapali Dream Valley 2",
+    "1st Avenue, Gaur City 1",
+    "Amarpali Silicon City Sec 76",
+    "5th Avenue",
+    "ATS Happy Trails Sec 10",
+    "Radha Sky Garden",
+    "RG Luxury Homes",
+    "Shatabdi Vihar Sec 61",
+    "Aims Golf Avenue 2, Sec 75",
+    "Nirala Greenshire Sec 2 GNW",
+    "Sanskrit Vihar Gaur City 2",
+    "AWHO Gurjinder Vihar GN",
+    "SKA Divya Tower",
+    "6th Avenue",
+    "Panchsheel Greens 1",
+    "Crossing Republic (Whole Township)",
+    "Dream Valley Villas (ADV-1)",
+    "Nirala Aspire",
+    "Ace City",
+    "Arihant Abode Sector 10 GN",
+    "Wave City Executive Floor",
+    "Galaxy Royale Society",
+    "Pan Oasis",
+    "Gulshan Homes",
+    "Coco County Sec 10",
+    "Divyansh Onyx",
+    "Luxuria Estate Society, Aditya World City",
+    "Palm Olympia",
+    "Amatra Homes Sec 10",
+    "Park Avenue Gaur City 1",
+    "Migsun Vilassa, Eta-2, Greater Noida",
+    "Dev Sai Sports Homes"
+  ],
+  "sponsors": [
+    {
+      "name": "Mech Journeys India Pvt. Ltd.",
+      "role": "Travel Partner (Since 2013)",
+      "logo": "assets/sponsor-2.png"
+    },
+    {
+      "name": "VK Optic Point",
+      "role": "Optical & Eye Care (Since 2002)",
+      "logo": "assets/sponsor-1.png"
+    },
+    {
+      "name": "Key Advice Realtors",
+      "role": "Real Estate Partner (चाबी घर की)",
+      "logo": "assets/sponsor-3.png"
+    }
+  ],
+  "organisers": [
+    {
+      "name": "प्रकाश कोटिया",
+      "role": "चेयरमैन"
+    },
+    {
+      "name": "भूपेश थपलियाल",
+      "role": "अध्यक्ष"
+    },
+    {
+      "name": "प्रकाश जोशी",
+      "role": "सचिव"
+    },
+    {
+      "name": "विजय आनंद सिंह",
+      "role": "संयुक्त सचिव"
+    },
+    {
+      "name": "चंद्रशेखर जोशी",
+      "role": "उपाध्यक्ष"
+    },
+    {
+      "name": "गंगा बिष्ट",
+      "role": "उपाध्यक्ष"
+    },
+    {
+      "name": "निवेदिता",
+      "role": "उपाध्यक्ष"
+    },
+    {
+      "name": "धीरज नैलवाल",
+      "role": "कोषाध्यक्ष"
+    },
+    {
+      "name": "हेमा जुयाल",
+      "role": "सांस्कृतिक सचिव"
+    },
+    {
+      "name": "दीपक जोशी",
+      "role": "कानूनी सलाहकार (अधिवक्ता, सुप्रीम कोर्ट)"
+    },
+    {
+      "name": "हरीश रावत",
+      "role": "मेला संयोजक"
+    }
+  ],
+  "posters": [],
+  "meetings": []
+}
