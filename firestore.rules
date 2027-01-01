@@ -4,8 +4,8 @@ service cloud.firestore {
     // Replace this placeholder with the Firebase Auth UID(s) of your admins.
     function isAdmin() {
       return request.auth != null && request.auth.uid in [
-        "REPLACE_WITH_ADMIN_UID"
-      ];
+        "WiQoKDG7fUVC2NTBtjIcC6ttKfA2"
+        ];
     }
 
     // Member contact details are never publicly readable. Visitors can only submit a valid registration.
